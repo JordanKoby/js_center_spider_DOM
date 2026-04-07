@@ -1,0 +1,2 @@
+"use strict";var wall=document.querySelector(".wall"),spider=document.querySelector(".spider"),wallWidth=wall.clientWidth,wallHeight=wall.clientHeight,spiderWidth=spider.offsetWidth,spiderHeight=spider.offsetHeight,centerTop=(wallHeight-spiderHeight)/2,centerLeft=(wallWidth-spiderWidth)/2;spider.style.position="absolute",spider.style.top="".concat(centerTop,"px"),spider.style.left="".concat(centerLeft,"px");
+//# sourceMappingURL=js_center_spider_DOM.562b9221.js.map
